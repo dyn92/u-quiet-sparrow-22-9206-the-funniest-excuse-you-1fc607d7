@@ -1,6 +1,6 @@
 import os
 
-LINE = "Sorry, my three alarms unionized overnight, held a vote, and unanimously gave me the day off."
+LINE = "My bed held me hostage, demanded three snoozes as ransom, and I paid in full because the pillow was armed."
 
 
 def main():
